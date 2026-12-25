@@ -1,0 +1,20 @@
+# Keil MDK build artifacts
+Objects/
+Listings/
+DebugConfig/
+*.uvguix*
+*.uvoptx
+*.bak*
+*.log
+*.hex
+*.bin
+*.axf
+*.map
+*.htm
+*.lst
+*.o
+*.crf
+*.d
+*.dep
+JLinkLog.txt
+Nu_Link_Driver.ini
